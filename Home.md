@@ -1,3 +1,5 @@
 # Macrobiotic Counselor Training Program
 
-* [Process 5 - Overview of Nutrition: Modern & Macrobiotics]
+## Process 5 - Overview of Nutrition: Modern & Macrobiotics
+
+* 
