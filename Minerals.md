@@ -2,7 +2,7 @@
 
 * [Calcium](http://www.healthcastle.com/nutrition101_calcium.shtml)
 * [Chromium](http://www.healthcastle.com/nutrition101_chromium.shtml)
-* [Copper](http://www.healthcastle.com/nutrition101_cooper.shtml)
+* [Copper](http://www.healthcastle.com/nutrition101_copper.shtml)
 * [Fluoride](http://www.healthcastle.com/nutrition101_fluoride.shtml)
 * [Iodine](http://www.healthcastle.com/nutrition101_iodine.shtml)
 * [Iron](http://www.healthcastle.com/nutrition101_iron.shtml)
