@@ -1,5 +1,3 @@
-# Macrobiotic Counselor Training Program
-
 ## Process 5 - Overview of Nutrition: Modern & Macrobiotics
 
 ### Topic 1: The Microscopic View
