@@ -1,0 +1,17 @@
+## Minerals
+
+* [Calcium](http://www.healthcastle.com/nutrition101_calcium.shtml)
+* [Chromium](http://www.healthcastle.com/nutrition101_chromium.shtml)
+* [Copper](http://www.healthcastle.com/nutrition101_cooper.shtml)
+* [Fluoride](http://www.healthcastle.com/nutrition101_fluoride.shtml)
+* [Iodine](http://www.healthcastle.com/nutrition101_iodine.shtml)
+* [Iron](http://www.healthcastle.com/nutrition101_iron.shtml)
+* [Magnesium](http://www.healthcastle.com/nutrition101_magnesium.shtml)
+* [Manganese](http://www.healthcastle.com/nutrition101_manganese.shtml)
+* [Molybdenum](http://www.healthcastle.com/nutrition101_molybdenum.shtml)
+* [Phosphorus](http://www.healthcastle.com/nutrition101_phosphorus.shtml)
+* [Selenium](http://www.healthcastle.com/nutrition101_selenium.shtml)
+* [Zinc](http://www.healthcastle.com/nutrition101_zinc.shtml)
+* [Potassium](http://www.healthcastle.com/nutrition101_potassium.shtml)
+* [Sodium](http://www.healthcastle.com/nutrition101_sodium.shtml)
+* [Chloride](http://www.healthcastle.com/nutrition101_chloride.shtml)
