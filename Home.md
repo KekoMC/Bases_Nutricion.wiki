@@ -13,3 +13,10 @@
 * [Macrobiotic view of food part 2]
 (http://www.macroamerica.activemoodle.com/pluginfile.php/2256/mod_resource/content/1/TheBasicsPt2.pdf)
 * [Macrobiotic nutrition theory](http://www.macroamerica.activemoodle.com/pluginfile.php/2259/mod_resource/content/1/MBnutritionTheory.pdf)
+* [Macrobiotic view of modern nutrition](http://www.macroamerica.activemoodle.com/pluginfile.php/2262/mod_resource/content/1/mbviewofmodernnutritionMICHIO.pdf)
+* [Whole grains traditional food](http://www.macroamerica.activemoodle.com/pluginfile.php/2265/mod_resource/content/1/wholegraintraditionalfood.pdf)
+* [Energy of food](http://www.macroamerica.activemoodle.com/pluginfile.php/2268/mod_resource/content/1/EnergyFoodAvelineWendy.pdf)
+* [Is cow's milk human food?](http://www.macroamerica.activemoodle.com/pluginfile.php/2271/mod_resource/content/1/IsMilkNatural_Kushi_.pdf)
+* [The Macrobiotic concept of "extremes"]
+(http://www.macroamerica.activemoodle.com/pluginfile.php/2274/mod_resource/content/1/extremes.pdf)
+* [Assignment: Macrobiotic diet FAQ](http://www.macroamerica.activemoodle.com/mod/assign/view.php?id=1758)
