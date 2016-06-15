@@ -18,3 +18,6 @@
 * [The Macrobiotic concept of "extremes"]
 (http://www.macroamerica.activemoodle.com/pluginfile.php/2274/mod_resource/content/1/extremes.pdf)
 * [Assignment: Macrobiotic diet FAQ](http://www.macroamerica.activemoodle.com/mod/assign/view.php?id=1758)
+
+### Topic 3: How Modern Science Supports Macrobiotic Nutrition
+* [Whole Grains Protection](http://www.macroamerica.activemoodle.com/pluginfile.php/2280/mod_resource/content/1/Whole_Grains_Protection.pdf)
