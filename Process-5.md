@@ -21,3 +21,6 @@
 
 ### Topic 3: How Modern Science Supports Macrobiotic Nutrition
 * [Whole Grains Protection](http://www.macroamerica.activemoodle.com/pluginfile.php/2280/mod_resource/content/1/Whole_Grains_Protection.pdf)
+
+### Topic 4: Criticism of Modern Nutrition and Macrobiotic Nutrition
+* [Macrobiotics at a crossroads] (http://www.michaelrossoff.com/macrobiotics-at-a-crossroads.html)
