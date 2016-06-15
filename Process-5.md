@@ -25,3 +25,4 @@
 ### Topic 4: Criticism of Modern Nutrition and Macrobiotic Nutrition
 * [Macrobiotics at a crossroads] (http://www.michaelrossoff.com/macrobiotics-at-a-crossroads.html)
 * [Is The Macrobiotic Diet Good For You?] (http://www.drweil.com/drw/u/QAA354925/macrobiotic-health)
+* [Criticism of Macrobiotics](http://skepdic.com/macrobiotics.html)
