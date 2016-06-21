@@ -5,7 +5,7 @@ Essential Special Dishes,
 Helpful Exercises and
 Personal Happiness Explorations
 
-PROCESS 6 PROJECT: CREATING NON-FOOD RECOMMENDATIONS & SPECIAL DISHES ASSIGNMENT
+[PROCESS 6 PROJECT: CREATING NON-FOOD RECOMMENDATIONS & SPECIAL DISHES ASSIGNMENT](http://www.macroamerica.activemoodle.com/mod/assign/view.php?id=1815)
 
 
 ### Topic 1: Basic Macrobiotic Home Remedies
