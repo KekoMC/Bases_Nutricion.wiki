@@ -29,3 +29,5 @@
 * [Criticism of modern nutrition]()
 * [Unhappy meals] (http://www.nytimes.com/2007/01/28/magazine/28nutritionism.t.html)
 * [In defense of food](http://michaelpollan.com/wordpress/wp-content/uploads/2010/05/in_defense_excerpt.pdf)
+
+[Alternative diet research](http://www.macroamerica.activemoodle.com/mod/assign/view.php?id=1761)
