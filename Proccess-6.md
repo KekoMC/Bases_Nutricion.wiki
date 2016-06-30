@@ -20,5 +20,9 @@ Personal Happiness Explorations
 * [Helpful Exercises #1: 8 Pieces of Brocade] (http://www.macroamerica.activemoodle.com/pluginfile.php/2343/mod_resource/content/1/8_pieces_of_brocade.pdf)
 * [Helpful Exercises #2: Hara Massage ] (http://www.macroamerica.activemoodle.com/pluginfile.php/2346/mod_resource/content/1/HaraMassage.pdf)
 * [Helpful Exercises #3: Breathing Practice]  (http://www.macroamerica.activemoodle.com/pluginfile.php/2349/mod_resource/content/1/breathing.pdf)
+* [Multimedia resource: 8 Pieces of Brocade DVD] (http://ymaa.com/publishing/dvd/qigong/simple_qigong_exercises_for_health)
+* [Multimedia resource: ENERGIZE YOURSELF WITH SELF MASSAGE AND DO-IN (DVD)] (http://www.greatlifeglobal.com/index.php?page=shop.product_details&flypage=vmj_genx_img1.tpl&product_id=6&category_id=9&vmcchk=1&option=com_virtuemart&Itemid=9)
+* [INTERNET RESOURCE: 7 BENEFITS OF REGULAR EXERCISE] (http://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20048389)
+
 
 
